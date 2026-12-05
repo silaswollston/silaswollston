@@ -105,10 +105,11 @@ main > .performances, .modal > .performances {
     grid-row: 3 / 5;
     grid-column: 2 / 3;
     padding: 1.25rem var(--inline-padding);
-    height: 100%;
     z-index: 1;
-    align-self: flex-end;
     justify-self: left;
+
+    height: auto;
+    align-self: baseline;
 }
 
 .events-container > .event > *:not(.heading, .shortened-info, .additional-line) {display: none}
